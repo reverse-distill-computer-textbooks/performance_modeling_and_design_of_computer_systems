@@ -1,0 +1,172 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01-modeling-leverage.md",
+    "title": "1. Getting leverage from queueing models",
+    "part": "I. Queueing basics"
+  },
+  {
+    "file": "chapters/02-queue-boundaries.md",
+    "title": "2. Defining a queueing system before solving it",
+    "part": "I. Queueing basics"
+  },
+  {
+    "file": "chapters/03-probability-toolkit.md",
+    "title": "3. Probability tools for workload models",
+    "part": "II. Probability tools"
+  },
+  {
+    "file": "chapters/04-simulation-variates.md",
+    "title": "4. Generating service and arrival variates",
+    "part": "II. Probability tools"
+  },
+  {
+    "file": "chapters/05-simulation-averages.md",
+    "title": "5. What simulation averages actually converge to",
+    "part": "II. Probability tools"
+  },
+  {
+    "file": "chapters/06-operational-laws.md",
+    "title": "6. Getting predictions from measured flow and occupancy",
+    "part": "III. Operational laws"
+  },
+  {
+    "file": "chapters/07-closed-system-what-if.md",
+    "title": "7. Predicting closed-system upgrades",
+    "part": "III. Operational laws"
+  },
+  {
+    "file": "chapters/08-discrete-markov-chains.md",
+    "title": "8. Markov chains at discrete steps",
+    "part": "IV. Markov chains and single queues"
+  },
+  {
+    "file": "chapters/09-ergodic-properties.md",
+    "title": "9. Ergodicity, returns, and long-run averages",
+    "part": "IV. Markov chains and single queues"
+  },
+  {
+    "file": "chapters/10-chains-in-practice.md",
+    "title": "10. Random surfers, shared slots, and generating functions",
+    "part": "IV. Markov chains and single queues"
+  },
+  {
+    "file": "chapters/11-exponential-and-poisson.md",
+    "title": "11. Exponential clocks and Poisson counts",
+    "part": "IV. Markov chains and single queues"
+  },
+  {
+    "file": "chapters/12-continuous-markov-chains.md",
+    "title": "12. Markov chains on a continuous clock",
+    "part": "IV. Markov chains and single queues"
+  },
+  {
+    "file": "chapters/13-markovian-single-server.md",
+    "title": "13. A Markovian Single Server and What Arrivals See",
+    "part": "IV. Markov chains and single queues"
+  },
+  {
+    "file": "chapters/14-parallel-server-queues.md",
+    "title": "14. Pooled Servers With and Without Waiting",
+    "part": "V. Server farms and networks"
+  },
+  {
+    "file": "chapters/15-staffing-a-server-pool.md",
+    "title": "15. Sizing a Server Pool for Load and Delay",
+    "part": "V. Server farms and networks"
+  },
+  {
+    "file": "chapters/16-reverse-time-and-departures.md",
+    "title": "16. Reverse-Time Arguments and Queue Departures",
+    "part": "V. Server farms and networks"
+  },
+  {
+    "file": "chapters/17-open-product-form-networks.md",
+    "title": "17. Open Queueing Networks and Product Form",
+    "part": "V. Server farms and networks"
+  },
+  {
+    "file": "chapters/18-multiclass-queueing-networks.md",
+    "title": "18. Tracking Job Classes in a Queueing Network",
+    "part": "V. Server farms and networks"
+  },
+  {
+    "file": "chapters/19-closed-networks-and-mva.md",
+    "title": "19. Closed Queueing Networks and Mean Value Analysis",
+    "part": "V. Server farms and networks"
+  },
+  {
+    "file": "chapters/20-heavy-tailed-workloads.md",
+    "title": "20. How heavy tails change systems decisions",
+    "part": "VI. Variability and heavy tails"
+  },
+  {
+    "file": "chapters/21-phase-type-and-block-chains.md",
+    "title": "21. Workload variability as a block Markov chain",
+    "part": "VI. Variability and heavy tails"
+  },
+  {
+    "file": "chapters/22-processor-sharing-networks.md",
+    "title": "22. Product forms for time-sharing networks",
+    "part": "VI. Variability and heavy tails"
+  },
+  {
+    "file": "chapters/23-inspection-paradox-and-fcfs.md",
+    "title": "23. Residual work explains FCFS waiting",
+    "part": "VI. Variability and heavy tails"
+  },
+  {
+    "file": "chapters/24-farm-task-assignment.md",
+    "title": "24. Routing tasks among parallel servers",
+    "part": "VI. Variability and heavy tails"
+  },
+  {
+    "file": "chapters/25-probability-transforms.md",
+    "title": "25. Use transforms to combine random quantities",
+    "part": "VI. Variability and heavy tails"
+  },
+  {
+    "file": "chapters/26-mg1-stationary-transforms.md",
+    "title": "26. Transforms for stationary FCFS M/G/1",
+    "part": "VI. Variability and heavy tails"
+  },
+  {
+    "file": "chapters/27-power-and-setup.md",
+    "title": "27. Power management with wake-up delays",
+    "part": "VI. Variability and heavy tails"
+  },
+  {
+    "file": "chapters/28-latency-and-fairness-metrics.md",
+    "title": "28. Metrics that distinguish schedulers",
+    "part": "VII. Scheduling a single server"
+  },
+  {
+    "file": "chapters/29-size-blind-nonpreemptive.md",
+    "title": "29. Nonpreemptive policies that ignore size",
+    "part": "VII. Scheduling a single server"
+  },
+  {
+    "file": "chapters/30-size-blind-preemptive.md",
+    "title": "30. Preemption without job-size predictions",
+    "part": "VII. Scheduling a single server"
+  },
+  {
+    "file": "chapters/31-size-aware-nonpreemptive.md",
+    "title": "31. Size or class at dispatch, without interruption",
+    "part": "VII. Scheduling a single server"
+  },
+  {
+    "file": "chapters/32-size-aware-preemptive.md",
+    "title": "32. Interruptible service with known priorities",
+    "part": "VII. Scheduling a single server"
+  },
+  {
+    "file": "chapters/33-srpt-and-fairness.md",
+    "title": "33. Shortest remaining work and fairness",
+    "part": "VII. Scheduling a single server"
+  }
+]
